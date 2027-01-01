@@ -7,10 +7,10 @@ Aucun secret dans ce fichier (dépôt public).
 
 | Chaîne | Workflow n8n | État |
 |---|---|---|
-| Elena Bellini | `SVbO9E94TSerwjvG` | Publication quotidienne en pause depuis le 31 décembre. Vidéos validées par bouton Telegram |
-| Sienna Valen | `9sTQ3bqjJkBXbUTj` | Même chose. Nouvelle ligne : elle dit être une IA |
-| Validation Elena et Sienna | `y7ui8C3E5x9vrV68` | Actif : YouTube et Instagram après le bouton. TikTok pas branché |
-| Long format 60 min | `cbQnDYBj5rEhLu4K` | Actif : mercredi et samedi, 14 h (Toronto). Envoi en privé, puis bouton pour rendre publique |
+| Elena Bellini | `SVbO9E94TSerwjvG` | Publication quotidienne en pause depuis le 31 décembre. Kling 3 avec voix native, 20 textes en style architecture |
+| Sienna Valen | `9sTQ3bqjJkBXbUTj` | Même chose : Kling 3, voix native, publication quotidienne en pause |
+| Validation Elena et Sienna | `y7ui8C3E5x9vrV68` | Actif : YouTube et Instagram après le bouton. TikTok prêt dans le flux (Zernio), désactivé : il manque la clé et les deux comptes |
+| Long format 60 min | `cbQnDYBj5rEhLu4K` | **Arrêté le 1er janvier 2027** (flux et horaire désactivés). La vidéo d'une heure est privée |
 | Retraités (Lucette et Armand) | `aYFdpaOLWx4jxIGG` | Construit. Aucune chaîne YouTube ni TikTok branchée, horaire désactivé |
 | Flotte 10 | [`BLUEPRINT_FLOTTE_10.md`](BLUEPRINT_FLOTTE_10.md) | Prête à cloner, aucun profil déployé |
 
@@ -24,17 +24,24 @@ Aucun secret dans ce fichier (dépôt public).
 | ID Instagram | `17841412699474832` | `17841412486205554` |
 | Portraits | | [`profil-sienna/`](profil-sienna/) |
 | Calques vidéo | [`hooks-bas/`](hooks-bas/) | [`calques-sienna-video/`](calques-sienna-video/) |
-| Musiques | [`audio/`](audio/) | [`audio-sienna/`](audio-sienna/) |
+| Musiques | Drive `audio-erwan-suno/elena/` | Drive `audio-erwan-suno/sienna/` |
 
 Collection de livres IA de Sienna : un premier guide PDF, « Sixty Seconds » (16 pages), est prêt mais pas encore en vente. Les autres titres restent à faire.
 
 ## Long format 60 min
 
 - Chaîne : [@Mabanga-DG](https://www.youtube.com/@Mabanga-DG), `UCxqR1Ho5QQ2NO-xkCJ_3vRw`, vidéos longues permises.
-- Musiques : 44 pistes instrumentales `audio/long_inst_*`, 81,7 min, tirées au hasard sans répétition dans une même vidéo.
+- Arrêté. Ses 44 pistes générées sont dans `_ARCHIVE_A_TRIER/audio/` : ne plus les utiliser.
 
 ## Retraités : Lucette et Armand
 
 - Un couple fictif proche de la retraite, un moment de vie par chanson. Noms provisoires.
 - Portraits et 3 épisodes : [`characters-retraites/`](characters-retraites/). Chansons Suno : [`audio-suno/`](audio-suno/) (à déposer).
 - Chanson de secours de l'épisode 1 : MiniMax Music v2, pas Suno.
+
+## Son des vidéos (règle du 1er janvier 2027)
+
+- Par défaut : la vidéo de Kling telle quelle, avec sa voix. Aucune musique, aucun ré-encodage, aucun texte incrusté.
+- Si un fichier `suno_*.mp3` est dans le dossier Drive du profil : mixé à -18 dB par [`mixage-suno.yml`](.github/workflows/mixage-suno.yml) (`-c:v copy`, image contrôlée identique). Si le mixage échoue, la voix native reste seule.
+- Ranger une chanson : `python3 ~/mabanga-assets/scripts/import_suno.py <url_suno> <elena|sienna|retraites|cinema>`, puis un clic sur Download dans Suno. L'extraction directe du flux est interdite par Suno, et seule une chanson téléchargée par son bouton avec un forfait payant est utilisable commercialement.
+- Les pistes générées par script sont dans `_ARCHIVE_A_TRIER/`.
