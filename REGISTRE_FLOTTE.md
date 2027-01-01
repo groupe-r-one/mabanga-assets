@@ -7,8 +7,8 @@ Aucun secret dans ce fichier (dépôt public).
 
 | Chaîne | Workflow n8n | État |
 |---|---|---|
-| Elena Bellini | `SVbO9E94TSerwjvG` | Publication quotidienne en pause depuis le 31 décembre. Kling 3 avec voix native, 20 textes en style architecture |
-| Sienna Valen | `9sTQ3bqjJkBXbUTj` | Même chose : Kling 3, voix native, publication quotidienne en pause |
+| Elena Bellini | `SVbO9E94TSerwjvG` | Horaire de 8 h en pause. Le flux propose la vidéo sur Telegram et ne publie plus directement (essai complet réussi le 1er janvier). Kling 3 avec voix native |
+| Sienna Valen | `9sTQ3bqjJkBXbUTj` | Même chose : horaire de 10 h en pause, proposition sur Telegram, essai complet réussi |
 | Validation Elena et Sienna | `y7ui8C3E5x9vrV68` | Actif : YouTube et Instagram après le bouton. TikTok prêt dans le flux (Zernio), désactivé : il manque la clé et les deux comptes |
 | Long format 60 min | `cbQnDYBj5rEhLu4K` | **Arrêté le 1er janvier 2027** (flux et horaire désactivés). La vidéo d'une heure est privée |
 | Retraités (Lucette et Armand) | `aYFdpaOLWx4jxIGG` | Construit. Aucune chaîne YouTube ni TikTok branchée, horaire désactivé |
