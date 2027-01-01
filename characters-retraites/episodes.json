@@ -1,0 +1,179 @@
+{
+ "univers": "Lucette (64 ans) et Armand (66 ans), couple fictif de Québécois proches de la retraite. Noms provisoires.",
+ "personnages": {
+  "lucette": {
+   "ref": "characters-retraites/lucette_ref.jpg",
+   "description": "Woman aged 64, short wavy silver-grey hair, thin round tortoiseshell glasses, mustard yellow cardigan over a white blouse"
+  },
+  "armand": {
+   "ref": "characters-retraites/armand_ref.jpg",
+   "description": "Man aged 66, white moustache, short white hair, navy checked flannel shirt, brown corduroy jacket"
+  }
+ },
+ "style": "Warm cinematic documentary film look, 35mm, natural skin with age lines, soft window light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+ "episodes": [
+  {
+   "id": "01-le-dernier-lundi",
+   "titre": "Le dernier lundi 🎵 #shorts",
+   "legende": "Quarante ans à se lever à 5 h. Et un lundi, plus rien ne sonne.\n\nLucette et Armand, une histoire en chansons.\n\nPersonnages et images créés avec l'IA.\n#retraite #chanson #couple #quebec",
+   "style_musique": "warm Quebec folk chanson, acoustic guitar, accordion, upright bass, tender older male and female duet, French, 92 BPM",
+   "paroles": "[Chorus]\nLe réveil a pas sonné\nLe café a tout son temps\nAprès quarante ans pressés\nOn commence à être lents\n[Verse]\nTa boîte à lunch est rangée\nMes souliers font plus de bruit\nOn avait tout calculé\nSauf quoi faire de mardi\n[Chorus]\nLe réveil a pas sonné\nLe café a tout son temps",
+   "scenes": [
+    {
+     "qui": [
+      "armand"
+     ],
+     "image": "Close-up, he lies in bed at dawn, wide awake, staring at a silent old alarm clock on the nightstand, blue morning light",
+     "mouvement": "he blinks, slowly turns his eyes to the clock, puzzled, slight push-in"
+    },
+    {
+     "qui": [
+      "lucette"
+     ],
+     "image": "She stands in a 1970s Quebec kitchen in her cardigan, pouring coffee into two mismatched mugs, steam rising, morning sun",
+     "mouvement": "steam rises, she pours and smiles to herself, static camera"
+    },
+    {
+     "qui": [
+      "armand"
+     ],
+     "image": "He stands at the front door wearing his jacket, holding an old metal lunch box out of habit, hand on the doorknob, realizing he has nowhere to go",
+     "mouvement": "he stops, looks down at the lunch box, and gently shakes his head with a shy smile"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "They sit side by side at the small kitchen table, two mugs, she pats his hand, warm light",
+     "mouvement": "she pats his hand, he laughs softly, slow push-in"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "They dance slowly in the kitchen in slippers, she rests her head on his shoulder, sunlight through lace curtains",
+     "mouvement": "they sway gently together, curtains move, slow orbit"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "Wide shot from outside at golden hour, they sit on the front porch swing of a small brick duplex, maple trees in autumn",
+     "mouvement": "the swing moves slowly, leaves fall, camera slowly pulls back"
+    }
+   ]
+  },
+  {
+   "id": "02-la-chambre-vide",
+   "titre": "La chambre vide 🎵 #shorts",
+   "legende": "Le dernier est parti avec le matelas. Il a laissé le silence.\n\nLucette et Armand, une histoire en chansons.\n\nPersonnages et images créés avec l'IA.\n#parents #chanson #nidvide #quebec",
+   "style_musique": "tender piano and cello ballad, older female voice, French chanson, 76 BPM",
+   "paroles": "[Chorus]\nLa chambre est grande à présent\nY'a juste un clou sur le mur\nOn a fait de beaux enfants\nLe silence, c'est moins sûr\n[Verse]\nT'as gardé son vieux chandail\nJ'ai gardé son numéro\nOn fait semblant que ça va\nOn met deux couverts de trop",
+   "scenes": [
+    {
+     "qui": [
+      "lucette"
+     ],
+     "image": "She stands in the doorway of an empty teenage bedroom, pale rectangles on the wall where posters were",
+     "mouvement": "she slowly leans on the door frame, slight push-in"
+    },
+    {
+     "qui": [
+      "armand"
+     ],
+     "image": "He carries the last cardboard box down a narrow staircase, winter light",
+     "mouvement": "he walks down carefully and pauses, handheld"
+    },
+    {
+     "qui": [
+      "lucette"
+     ],
+     "image": "Close-up, she holds an old hockey sweater against her cheek",
+     "mouvement": "she closes her eyes and breathes in, static"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "At the dinner table set for four, only the two of them sit, they look at the extra plates",
+     "mouvement": "they look at each other and start to smile, slow push-in"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "They paint the empty bedroom bright yellow, paint on their noses, laughing",
+     "mouvement": "he dabs paint on her nose, she laughs, handheld"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "The bedroom is now a small music room, he plays acoustic guitar, she sings, warm lamp light",
+     "mouvement": "he strums, she sways and sings, slow orbit"
+    }
+   ]
+  },
+  {
+   "id": "03-premier-cours-de-danse",
+   "titre": "Premier cours de danse à 66 ans 🎵 #shorts",
+   "legende": "Il a dit non trois fois. Elle avait déjà payé.\n\nLucette et Armand, une histoire en chansons.\n\nPersonnages et images créés avec l'IA.\n#danse #couple #chanson #quebec",
+   "style_musique": "playful swing manouche, clarinet, brushed drums, older male and female duet, French, 132 BPM",
+   "paroles": "[Chorus]\nUn pas à gauche, un pas de trop\nJ'ai deux pieds gauches et mal au dos\nMais quand tu ris, ma belle Lucette\nJe danserais sur la planète\n[Verse]\nT'avais payé, j'ai dit non\nT'as sorti mes beaux souliers\nTrois fois non, ça fait un oui\nDans les bras de ma moitié",
+   "scenes": [
+    {
+     "qui": [
+      "armand"
+     ],
+     "image": "He sits in an armchair with crossed arms shaking his head, living room, comic expression",
+     "mouvement": "he shakes his head firmly, static camera"
+    },
+    {
+     "qui": [
+      "lucette"
+     ],
+     "image": "Close-up, she holds up two dance class tickets and a pair of polished shoes with a victorious grin",
+     "mouvement": "she wiggles the tickets, slight push-in"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "In a community hall with wooden floor and string lights, they hold each other stiffly, he looks at his feet",
+     "mouvement": "they take an awkward step, he winces, handheld"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "He has stepped on her foot, both burst out laughing, other older couples blurred behind",
+     "mouvement": "they laugh and hold on to each other, static"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "He spins her under the string lights, her cardigan flares, joyful",
+     "mouvement": "she spins, lights blur, camera orbits"
+    },
+    {
+     "qui": [
+      "lucette",
+      "armand"
+     ],
+     "image": "They walk home at night on a snowy Montreal street, he carries her shoes, she wears his jacket",
+     "mouvement": "they walk away slowly, snow falls, static camera"
+    }
+   ]
+  }
+ ]
+}
