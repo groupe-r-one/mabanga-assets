@@ -1,0 +1,540 @@
+[
+ {
+  "slug": "la-rue-des-erables",
+  "nom": "LA RUE DES ÉRABLES",
+  "niche": "Série chorale : quatre voisins, une rue, un petit drame par épisode",
+  "public": "Familles et 35 ans et plus, Québec",
+  "revenu_envisage": "Publicité YouTube, commandite locale",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "11 18 * * 4",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "ginette": "Fictional Quebec woman aged 58, curly red-dyed hair, purple quilted housecoat, lively eyes",
+   "marcel": "Fictional Quebec man aged 70, bald, white beard, old blue cap, beige work vest",
+   "nadia": "Fictional Quebec nurse aged 34 of Algerian descent, dark hair in a bun, green scrubs under a grey wool coat",
+   "theo": "Fictional Quebec man aged 27, tall, messy brown hair, round glasses, orange bicycle courier jacket"
+  },
+  "episodes": [
+   {
+    "id": "01-la-tempete",
+    "titre": "La tempête #shorts",
+    "legende": "Une pelle pour quatre. Et 40 cm de neige.\n\nLa Rue des Érables, épisode 1.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "gentle Quebec folk, fiddle, acoustic guitar, warm choir, French, 100 BPM",
+    "paroles": "[Chorus]\nSur la rue des Érables\nQuand la neige tombe dru\nY'a toujours une place à table\nPour le voisin qu'on n'a pas vu",
+    "scenes": [
+     {
+      "qui": [
+       "ginette"
+      ],
+      "image": "She looks out of a frosted window at a street buried in snow",
+      "mouvement": "she wipes the glass and gasps"
+     },
+     {
+      "qui": [
+       "marcel"
+      ],
+      "image": "He stands in deep snow holding a broken shovel, duplex street in Montreal",
+      "mouvement": "he looks at the broken handle and sighs"
+     },
+     {
+      "qui": [
+       "nadia",
+       "theo"
+      ],
+      "image": "They push a small car stuck in a snowbank together, snow falling",
+      "mouvement": "they push, the car rocks, they laugh"
+     },
+     {
+      "qui": [
+       "ginette",
+       "marcel"
+      ],
+      "image": "In a cosy kitchen they serve bowls of pea soup, steam, warm lamp",
+      "mouvement": "she hands him a bowl, steam rises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "coach-marco",
+  "nom": "COACH MARCO",
+  "niche": "Remise en forme douce pour les hommes de plus de 45 ans",
+  "public": "Hommes de 45 à 65 ans",
+  "revenu_envisage": "Guide PDF, affiliation équipement",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "13 6 * * 1,4",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "marco": "Fictional man aged 52, short grey hair, trimmed grey beard, sturdy build, navy long-sleeve training top"
+  },
+  "episodes": [
+   {
+    "id": "01-les-escaliers",
+    "titre": "Les escaliers gagnent toujours #shorts",
+    "legende": "Deux étages. Zéro souffle. On commence là.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "upbeat acoustic rock, male voice, French, 112 BPM",
+    "paroles": "[Chorus]\nUne marche à la fois\nLe souffle revient\nUne marche à la fois\nJe repars de loin",
+    "scenes": [
+     {
+      "qui": [
+       "marco"
+      ],
+      "image": "He stops halfway up a stairwell, hand on the rail, out of breath",
+      "mouvement": "he breathes and laughs at himself"
+     },
+     {
+      "qui": [
+       "marco"
+      ],
+      "image": "He walks in a park at dawn",
+      "mouvement": "he walks steadily toward camera"
+     },
+     {
+      "qui": [
+       "marco"
+      ],
+      "image": "He does a slow squat next to a kitchen chair",
+      "mouvement": "he lowers and rises slowly"
+     },
+     {
+      "qui": [
+       "marco"
+      ],
+      "image": "He reaches the top of the same stairs smiling",
+      "mouvement": "he raises both arms"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "chef-amina",
+  "nom": "CHEF AMINA",
+  "niche": "Soupers de semaine à petit budget, cuisine du monde",
+  "public": "Parents pressés",
+  "revenu_envisage": "Livre de recettes, affiliation cuisine",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "17 16 * * 1,3,5",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "amina": "Fictional woman aged 41 of Senegalese descent, colourful headwrap, warm smile, denim apron over a white shirt"
+  },
+  "episodes": [
+   {
+    "id": "01-le-frigo-vide",
+    "titre": "Le frigo vide #shorts",
+    "legende": "Un oignon, du riz, trois œufs. On mange dans 15 minutes.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "afro-folk guitar, percussion, joyful female voice, French, 108 BPM",
+    "paroles": "[Chorus]\nY'a presque rien dans le frigo\nMais y'a du monde autour du feu\nUn peu de riz, un oignon chaud\nEt on est bien, et on est mieux",
+    "scenes": [
+     {
+      "qui": [
+       "amina"
+      ],
+      "image": "She opens an almost empty fridge and raises an eyebrow",
+      "mouvement": "she looks at the camera, amused"
+     },
+     {
+      "qui": [
+       "amina"
+      ],
+      "image": "Close-up, she slices an onion on a wooden board",
+      "mouvement": "she slices steadily"
+     },
+     {
+      "qui": [
+       "amina"
+      ],
+      "image": "She tosses golden fried rice in a wok, steam",
+      "mouvement": "rice flies and lands in the wok"
+     },
+     {
+      "qui": [
+       "amina"
+      ],
+      "image": "She sets a big colourful dish on a wooden table",
+      "mouvement": "steam rises, she smiles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "leo-crea",
+  "nom": "LÉO CRÉA",
+  "niche": "Jeune créateur : IA, montage et petits projets expliqués simplement",
+  "public": "18 à 30 ans",
+  "revenu_envisage": "Modèles numériques, affiliation logiciels",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "19 12 * * 2,5",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "leo": "Fictional man aged 23 of mixed Haitian and Quebec descent, short twists, oversized cream hoodie, silver headphones around the neck"
+  },
+  "episodes": [
+   {
+    "id": "01-premier-client",
+    "titre": "Mon premier client #shorts",
+    "legende": "Zéro client. Un portable. Une idée un peu niaiseuse.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "lo-fi hip hop, soft rap in Quebec French, 88 BPM",
+    "paroles": "[Chorus]\nPas de plan, juste une idée\nDeux heures du mat', l'écran bleu\nPas de plan, mais j'ai osé\nPis ça commence à peu",
+    "scenes": [
+     {
+      "qui": [
+       "leo"
+      ],
+      "image": "He sits at a messy desk at night lit by a laptop",
+      "mouvement": "he types, stops, smiles"
+     },
+     {
+      "qui": [
+       "leo"
+      ],
+      "image": "He sketches ideas on sticky notes on a wall",
+      "mouvement": "he sticks a note and steps back"
+     },
+     {
+      "qui": [
+       "leo"
+      ],
+      "image": "He looks at his phone in disbelief on a metro platform",
+      "mouvement": "he covers his mouth, surprised"
+     },
+     {
+      "qui": [
+       "leo"
+      ],
+      "image": "He shakes hands in a small café",
+      "mouvement": "they shake hands warmly"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "maya-deco",
+  "nom": "MAYA DÉCO",
+  "niche": "Petits appartements, petits budgets, avant et après",
+  "public": "Locataires de 22 à 40 ans",
+  "revenu_envisage": "Affiliation décoration, guide PDF",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "23 11 * * 3,6",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "maya": "Fictional woman aged 29 of Korean descent, shoulder-length black hair, terracotta overalls over a cream t-shirt"
+  },
+  "episodes": [
+   {
+    "id": "01-trois-et-demi",
+    "titre": "Le 3 et demi beige #shorts",
+    "legende": "Tout est beige. Même le propriétaire.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "bright indie pop, female voice, French, 116 BPM",
+    "paroles": "[Chorus]\nUn peu de bleu sur le beige\nUne lampe au bon endroit\nDehors il neige et il neige\nMais ici c'est chez moi",
+    "scenes": [
+     {
+      "qui": [
+       "maya"
+      ],
+      "image": "She stands in an empty beige apartment, unimpressed",
+      "mouvement": "she looks around slowly"
+     },
+     {
+      "qui": [
+       "maya"
+      ],
+      "image": "She paints a wall deep blue with a roller",
+      "mouvement": "she rolls paint upward"
+     },
+     {
+      "qui": [
+       "maya"
+      ],
+      "image": "She hangs thrifted frames on the blue wall",
+      "mouvement": "she straightens a frame"
+     },
+     {
+      "qui": [
+       "maya"
+      ],
+      "image": "She sits in the finished cosy living room with a lamp on",
+      "mouvement": "she switches the lamp on and relaxes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "papa-poule",
+  "nom": "PAPA POULE",
+  "niche": "Humour familial : un père seul avec ses deux grands ados invisibles à l’écran",
+  "public": "Parents",
+  "revenu_envisage": "Publicité YouTube, livre humoristique",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "29 17 * * 2,6",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "simon": "Fictional Quebec man aged 43, messy brown hair, stubble, plaid shirt with a small food stain, tired kind eyes"
+  },
+  "episodes": [
+   {
+    "id": "01-le-lunch",
+    "titre": "Le lunch #shorts",
+    "legende": "7 h 42. Le pain est gelé. Personne ne panique. Sauf moi.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "comic ska, trumpet, male voice, French, 140 BPM",
+    "paroles": "[Chorus]\nLe pain est gelé, le chat est mouillé\nL'autobus est déjà passé\nJe suis un père organisé\nJuste pas aujourd'hui",
+    "scenes": [
+     {
+      "qui": [
+       "simon"
+      ],
+      "image": "He stares at a frozen loaf of bread in a messy kitchen",
+      "mouvement": "he knocks the bread on the counter"
+     },
+     {
+      "qui": [
+       "simon"
+      ],
+      "image": "He runs in socks holding two lunch bags in a hallway",
+      "mouvement": "he slides on the floor"
+     },
+     {
+      "qui": [
+       "simon"
+      ],
+      "image": "He stands on the porch waving at a yellow school bus leaving",
+      "mouvement": "he stops and drops his arms"
+     },
+     {
+      "qui": [
+       "simon"
+      ],
+      "image": "He eats the forgotten lunch alone on the porch steps, satisfied",
+      "mouvement": "he shrugs and takes a bite"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "biscuit-et-prune",
+  "nom": "BISCUIT ET PRUNE",
+  "niche": "Humour et petites leçons pour les enfants de 8 ans, en animation",
+  "public": "Enfants de 7 à 9 ans",
+  "revenu_envisage": "Publicité contextuelle seulement, livre illustré",
+  "famille": true,
+  "pour_enfants": true,
+  "cron": "31 9 * * 6",
+  "style": "Charming 3D clay animation, soft studio light, pastel colours, rounded shapes, child friendly. Vertical 9:16, no text, no logo.",
+  "personnages": {
+   "biscuit": "Cartoon 3D clay-style beige dog with a red scarf and big round eyes",
+   "prune": "Cartoon 3D clay-style small purple cat with a yellow raincoat and a curious look"
+  },
+  "episodes": [
+   {
+    "id": "01-le-bruit",
+    "titre": "Le drôle de bruit #shorts",
+    "legende": "Il y a un bruit dans le garage. Biscuit a peur. Prune a une lampe.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "playful ukulele and xylophone, cheerful voice, French, 120 BPM",
+    "paroles": "[Chorus]\nC'est quoi ce bruit dans le noir\nEst-ce un monstre ou un tiroir\nAllume, allume, viens donc voir\nC'est juste un peu de brouillard",
+    "scenes": [
+     {
+      "qui": [
+       "biscuit"
+      ],
+      "image": "The dog hides under a blanket in a cosy attic",
+      "mouvement": "the blanket trembles"
+     },
+     {
+      "qui": [
+       "prune"
+      ],
+      "image": "The cat holds a flashlight bravely in front of a garage door",
+      "mouvement": "it lifts the flashlight"
+     },
+     {
+      "qui": [
+       "biscuit",
+       "prune"
+      ],
+      "image": "They open the door together, light spills out",
+      "mouvement": "the door opens slowly"
+     },
+     {
+      "qui": [
+       "biscuit",
+       "prune"
+      ],
+      "image": "They laugh with a wobbling old washing machine",
+      "mouvement": "the machine wobbles, they laugh"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "docteur-jardin",
+  "nom": "DOCTEUR JARDIN",
+  "niche": "Potager de balcon et plantes sauvées de justesse",
+  "public": "Débutants, ville",
+  "revenu_envisage": "Affiliation jardinage, calendrier de semis PDF",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "37 10 * * 0",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "rene": "Fictional Quebec man aged 61, straw hat, grey ponytail, green canvas apron, soil on his hands"
+  },
+  "episodes": [
+   {
+    "id": "01-le-basilic",
+    "titre": "Le basilic mourait #shorts",
+    "legende": "Il ne manquait pas d’eau. Il en avait trop.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "soft bossa, nylon guitar, older male voice, French, 96 BPM",
+    "paroles": "[Chorus]\nDoucement sur l'arrosoir\nLes racines veulent respirer\nUn peu de soleil, un peu d'espoir\nEt tout peut recommencer",
+    "scenes": [
+     {
+      "qui": [
+       "rene"
+      ],
+      "image": "He examines a wilted basil plant like a doctor",
+      "mouvement": "he lifts a leaf gently"
+     },
+     {
+      "qui": [
+       "rene"
+      ],
+      "image": "Close-up, he loosens wet soil from roots",
+      "mouvement": "soil falls from his hands"
+     },
+     {
+      "qui": [
+       "rene"
+      ],
+      "image": "He repots the plant on a sunny balcony",
+      "mouvement": "he presses the soil"
+     },
+     {
+      "qui": [
+       "rene"
+      ],
+      "image": "He smells a lush green basil plant",
+      "mouvement": "he closes his eyes and smiles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "claire-budget",
+  "nom": "CLAIRE BUDGET",
+  "niche": "Petites économies de tous les jours, sans conseil de placement",
+  "public": "25 à 45 ans",
+  "revenu_envisage": "Modèle de budget, affiliation",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "41 7 * * 1",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "claire": "Fictional woman aged 37, blonde bob, blue blazer over a striped t-shirt, pencil behind the ear"
+  },
+  "episodes": [
+   {
+    "id": "01-abonnements",
+    "titre": "Les abonnements oubliés #shorts",
+    "legende": "Neuf abonnements. J’en utilisais deux.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "light electro pop, female voice, French, 110 BPM",
+    "paroles": "[Chorus]\nUn p'tit cinq, un p'tit dix\nÇa part sans dire un mot\nJ'ai fait ma liste, j'ai fait mon tri\nIl m'en reste un peu plus gros",
+    "scenes": [
+     {
+      "qui": [
+       "claire"
+      ],
+      "image": "She reads a long paper bill at a kitchen table, eyes wide",
+      "mouvement": "the paper unrolls"
+     },
+     {
+      "qui": [
+       "claire"
+      ],
+      "image": "She crosses out lines with a red pencil",
+      "mouvement": "she crosses a line firmly"
+     },
+     {
+      "qui": [
+       "claire"
+      ],
+      "image": "She drops coins into a glass jar",
+      "mouvement": "coins fall"
+     },
+     {
+      "qui": [
+       "claire"
+      ],
+      "image": "She relaxes on a park bench with a thermos",
+      "mouvement": "she sips and smiles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "noah-route",
+  "nom": "NOAH SUR LA ROUTE",
+  "niche": "Escapades à petit prix en fourgonnette",
+  "public": "25 à 50 ans",
+  "revenu_envisage": "Affiliation plein air, cartes PDF",
+  "famille": true,
+  "pour_enfants": false,
+  "cron": "43 15 * * 5",
+  "style": "Warm cinematic film look, 35mm, natural skin texture, soft natural light, subtle grain. Vertical 9:16 full-frame photo, no text, no logo, no split screen.",
+  "personnages": {
+   "noah": "Fictional man aged 33 of Atikamekw descent, long dark hair tied back, olive rain jacket, calm smile"
+  },
+  "episodes": [
+   {
+    "id": "01-premier-matin",
+    "titre": "Premier matin #shorts",
+    "legende": "Aucune cloche. Juste le fleuve.\n\nPersonnages et images créés avec l'IA.",
+    "style_musique": "cinematic indie folk, baritone voice, French, 90 BPM",
+    "paroles": "[Chorus]\nLa route est longue et c'est tant mieux\nLe fleuve avance à côté de moi\nJ'ai deux cafés, j'ai le ciel bleu\nEt nulle part où je dois",
+    "scenes": [
+     {
+      "qui": [
+       "noah"
+      ],
+      "image": "He opens the back doors of an old van facing the St. Lawrence river at sunrise",
+      "mouvement": "doors open, light floods in"
+     },
+     {
+      "qui": [
+       "noah"
+      ],
+      "image": "He brews coffee on a small stove",
+      "mouvement": "steam rises"
+     },
+     {
+      "qui": [
+       "noah"
+      ],
+      "image": "He drives along a coastal road",
+      "mouvement": "landscape passes, he smiles"
+     },
+     {
+      "qui": [
+       "noah"
+      ],
+      "image": "Wide shot, he sits on a rock by the river at dusk",
+      "mouvement": "waves move, static camera"
+     }
+    ]
+   }
+  ]
+ }
+]
