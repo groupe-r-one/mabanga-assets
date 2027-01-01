@@ -1,0 +1,35 @@
+# Mixe un MP3 Suno à -18 dB sous la voix d'une vidéo, sans toucher à l'image (ffmpeg -c:v copy).
+# Lancé par les flux n8n d'Elena et de Sienna, seulement si un fichier suno_*.mp3 existe dans le dossier Drive du profil.
+# Les adresses reçues ne sont jamais affichées dans le journal (dépôt public).
+name: mixage-suno
+on:
+  workflow_dispatch:
+    inputs:
+      video_url: {required: true, type: string}
+      musique_url: {required: true, type: string}
+      depot_url: {required: true, type: string}
+permissions: {}
+jobs:
+  mixer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Mixer et déposer
+        run: |
+          set -euo pipefail
+          lire() { jq -r ".inputs.$1" "$GITHUB_EVENT_PATH"; }
+          for c in video_url musique_url depot_url; do u=$(lire $c); echo "::add-mask::$u"; case "$u" in https://*) ;; *) echo "adresse refusée : $c"; exit 1;; esac; done
+          curl -fsSL --proto '=https' "$(lire video_url)" -o v.mp4
+          curl -fsSL --proto '=https' "$(lire musique_url)" -o m.mp3
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
+          F=$(awk "BEGIN{print ($D>1)?$D-1:0}")
+          M="[1:a]volume=-18dB,afade=t=in:d=0.3,afade=t=out:st=$F:d=1"
+          if [ -n "$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 v.mp4)" ]; then
+            G="$M[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95:level=false[a]"
+          else G="$M[a]"; fi
+          ffmpeg -v error -y -i v.mp4 -stream_loop -1 -i m.mp3 -filter_complex "$G" -map 0:v:0 -map '[a]' -c:v copy -c:a aac -b:a 192k -t "$D" -movflags +faststart s.mp4
+          e() { ffmpeg -v error -i "$1" -map 0:v:0 -c copy -f md5 -; }
+          [ "$(e v.mp4)" = "$(e s.mp4)" ] && echo "image identique : oui" || { echo "image modifiée"; exit 1; }
+          curl -fsS --proto '=https' -X PUT -H 'Content-Type: video/mp4' --data-binary @s.mp4 "$(lire depot_url)" -o /dev/null && echo déposée
